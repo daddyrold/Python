@@ -1,0 +1,7 @@
+print("----- WELCOME TO BMI CALCULATOR -----")
+print()
+height = float(input("Height: "))
+weight = float(input("Weight: "))
+(bmi) = float(weight / height ** 2)
+print()
+print(f"Body Mass Index:  {round(bmi, 2)}")
